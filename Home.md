@@ -1,1 +1,1 @@
-[text](#Installation)Welcome to the getting-started-app wiki!
+[text](Installation)Welcome to the getting-started-app wiki!
