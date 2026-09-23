@@ -1,1 +1,6 @@
-[text](Installation)Welcome to the getting-started-app wiki!
+# Getting Started App
+
+Contents
+- [Installation](Installation)
+- [Contributing](Contributing)
+- [API Reference](API Reference)
